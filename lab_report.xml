@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LabReport>
+    <ReportHeader>
+        <ReportID>LAB-2026-001</ReportID>
+        <PatientID>PAT-9988</PatientID>
+        <LabName>City Diagnostic Center</LabName>
+        <CollectedAt>2026-05-01T09:00:00</CollectedAt>
+        <ReportedAt>2026-05-01T17:00:00</ReportedAt>
+    </ReportHeader>
+    <TestGroup category="Hematology" subcategory="Complete Blood Count">
+        <Test name="Hemoglobin" code="HGB">
+            <Value>14.2</Value>
+            <Unit>g/dL</Unit>
+            <ReferenceRange>
+                <Low>13.5</Low>
+                <High>17.5</High>
+            </ReferenceRange>
+            <Status>Normal</Status>
+        </Test>
+        <Test name="White Blood Cell Count" code="WBC">
+            <Value>11.5</Value>
+            <Unit>10^3/uL</Unit>
+            <ReferenceRange>
+                <Low>4.5</Low>
+                <High>11.0</High>
+            </ReferenceRange>
+            <Status>High</Status>
+        </Test>
+    </TestGroup>
+    <TestGroup category="Biochemistry" subcategory="Metabolic">
+        <Test name="Fasting Glucose" code="GLU">
+            <Value>145</Value>
+            <Unit>mg/dL</Unit>
+            <ReferenceRange>
+                <Low>70</Low>
+                <High>99</High>
+            </ReferenceRange>
+            <Status>High</Status>
+        </Test>
+        <Test name="ALT" code="ALT">
+            <Value>45</Value>
+            <Unit>U/L</Unit>
+            <ReferenceRange>
+                <Low>7</Low>
+                <High>56</High>
+            </ReferenceRange>
+            <Status>Normal</Status>
+        </Test>
+    </TestGroup>
+</LabReport>
